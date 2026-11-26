@@ -27,3 +27,11 @@ coverage/
 Thumbs.db
 .vscode/
 .idea/
+
+# Local design preview with personal photos; review before sharing
+/outputs/hamza-attia-interface-preview.html
+/outputs/hamza-attia-centered-preview.html
+
+# Temporary previews and rendered reference pages
+/work/
+/outputs/hamza-attia-video-centered-preview.html
