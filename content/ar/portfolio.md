@@ -46,14 +46,13 @@
 
 **دوري في البرنامج:** الإعداد والتقديم.
 
-- الحلقة 1: https://youtu.be/FS7gco4s9eE
-- الحلقة 2: https://youtu.be/ZjLgXPc0GZ4
-- الحلقة 3: https://youtu.be/MihAHNu0c_s
-- الحلقة 4: https://youtu.be/NH7kqKlRstM
-- الحلقة 5: https://youtu.be/SG2JPH2yBoo
-- الحلقة 6: https://youtu.be/eOIDxjUqPvY
-- الحلقة 7: https://youtu.be/KeHJeS7AtyU
-
+- الحلقة 1: https://youtu.be/ZjLgXPc0GZ4?si=Mnt1itxQgd-bor9B
+- الحلقة 2: https://youtu.be/SG2JPH2yBoo?si=cbYkpq2u4ZcCEGjV
+- الحلقة 3: https://youtu.be/FS7gco4s9eE?si=nJLJeKbHIJwhkrbz
+- الحلقة 4: https://youtu.be/MihAHNu0c_s?si=pzKJAS0ybu6mnvdG
+- الحلقة 5: https://youtu.be/KeHJeS7AtyU?si=lvwPFYRGhdmI7j6b
+- الحلقة 6: https://youtu.be/NH7kqKlRstM?si=DV5400y-bLcGBkrf
+- الحلقة 7: https://youtu.be/eOIDxjUqPvY?si=6zCZIqWSGvjUB4tP
 ## أعمال من ألحاني
 
 **كل لحن يبدأ بفكرة، ثم يبحث عن صوته الخاص.**
