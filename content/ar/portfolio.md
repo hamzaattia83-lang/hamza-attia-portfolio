@@ -32,11 +32,11 @@
 
 **دوري في البرنامج:** المشاركة في الفكرة والإعداد والتلحين والغناء، والإشراف على تنفيذ الموسيقى والبرنامج ككل.
 
-- كولاج 1: https://youtu.be/YwSaDYMAnN4
-- كولاج 2: https://youtu.be/6RHhBEzxThI
-- كولاج 3: https://youtu.be/emio2iW24BE
-- كولاج 4: https://youtu.be/C5ou0jvh250
-- كولاج 5: https://youtu.be/clKtfxGoK4g
+- الحلقة 1: https://youtu.be/YwSaDYMAnN4
+- الحلقة 2: https://youtu.be/6RHhBEzxThI
+- الحلقة 3: https://youtu.be/emio2iW24BE
+- الحلقة 4: https://youtu.be/C5ou0jvh250
+- الحلقة 5: https://youtu.be/clKtfxGoK4g
 
 ## راديو براح
 
@@ -46,13 +46,13 @@
 
 **دوري في البرنامج:** الإعداد والتقديم.
 
-- الحلقة 1: https://youtu.be/eOIDxjUqPvY
-- الحلقة 2: https://youtu.be/NH7kqKlRstM
-- الحلقة 3: https://youtu.be/KeHJeS7AtyU
-- الحلقة 4: https://youtu.be/SG2JPH2yBoo
-- الحلقة 5: https://youtu.be/MihAHNu0c_s
-- الحلقة 6: https://youtu.be/ZjLgXPc0GZ4
-- الحلقة 7: https://youtu.be/FS7gco4s9eE
+- الحلقة 1: https://youtu.be/FS7gco4s9eE
+- الحلقة 2: https://youtu.be/ZjLgXPc0GZ4
+- الحلقة 3: https://youtu.be/MihAHNu0c_s
+- الحلقة 4: https://youtu.be/NH7kqKlRstM
+- الحلقة 5: https://youtu.be/SG2JPH2yBoo
+- الحلقة 6: https://youtu.be/eOIDxjUqPvY
+- الحلقة 7: https://youtu.be/KeHJeS7AtyU
 
 ## أعمال من ألحاني
 
@@ -103,7 +103,7 @@
 - في قلبي كل شيء: https://www.facebook.com/reel/1695587181774345
 - الجفا ما يابن: https://www.facebook.com/reel/997619873038275
 - ما جربتش أبكي: https://www.facebook.com/reel/1650732875995659
-- ولحن الحب: https://www.facebook.com/reel/1576061097450357
+- ولحن الحب: https://www.facebook.com/reel/1504173754264281
 - ظلال الياسمين: https://www.facebook.com/reel/36966439389665910
 
 ### أعمال الألبوم
@@ -128,17 +128,16 @@
 
 **دوري في الجلسات:** [العزف / التقديم / الإعداد / غير ذلك]
 
-- سماعي 1: https://youtu.be/lfqJ342qFfc
-- سماعي 2: https://youtu.be/cYTiJ4dsNec
-- سماعي 3: https://youtu.be/RvJC-zOIIqk
-- سماعي 4: https://youtu.be/5WGmA3mKBZU
-- سماعي 5: https://youtu.be/gGZo5Ms9UIk
-- سماعي 6: https://youtu.be/FDREPGtJrZE
-- سماعي 7: https://www.facebook.com/reel/1488802512052748
-- سماعي 8: https://www.facebook.com/reel/3790471524611781
-- سماعي 9: https://www.facebook.com/reel/753705483335556
-- سماعي 10: https://www.facebook.com/reel/928971172165273
-- سماعي 11: https://youtu.be/XsGz8Udhp_M
+- مقطع 1 نبض ونبض (كاملة): https://youtu.be/lfqJ342qFfc
+- مقطع 2 آلة العود (كاملة): https://youtu.be/cYTiJ4dsNec
+- مقطع 3 مالوف جدي وجدك (كاملة): https://youtu.be/RvJC-zOIIqk
+- مقطع 4 أخفي الهوى ومدامعي تبديه: https://youtu.be/5WGmA3mKBZU
+- مقطع 5 مصطفى نجم وإبراهيم التارقي يعزفون حسن عريبي: https://youtu.be/gGZo5Ms9UIk
+- مقطع 6 بوح (كاملة): https://youtu.be/FDREPGtJrZE
+- مقطع 8 الليل أقبل والوجود سكون: https://www.facebook.com/reel/3790471524611781
+- مقطع 9 كن محبا: https://www.facebook.com/reel/753705483335556
+- مقطع 10 مولاي إني ببابك: https://www.facebook.com/reel/928971172165273
+- مقطع 11 النفس تبكي: https://youtu.be/XsGz8Udhp_M
 
 ## لقاءات
 
